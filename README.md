@@ -59,6 +59,7 @@ Here are some ideas to get you started:
 ### Latest Blogs (ajeetraina.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [How I Built a Private AI Assistant with MedGemma and Docker Model Runner on NVIDIA Jetson Thor](https://www.ajeetraina.com/how-i-built-a-private-ai-assistant-with-medgemma-and-docker-model-runner-on-nvidia-jetson-thor/)
 - [Pulling Docker Sandbox Kits from a Private Registry: Why HTTP Isn't Enough](https://www.ajeetraina.com/pulling-docker-sandbox-kits-from-a-private-registry-why-http-isnt-enough/)
 - [Isn't a Prompt Enough? Why We Need Docker Sandboxes](https://www.ajeetraina.com/isnt-a-prompt-enough-why-we-need-docker-sandboxes/)
 - [Can I run Docker Sandboxes on Raspberry Pi 5?](https://www.ajeetraina.com/running-docker-sandboxes-on-raspberry-pi-5/)
@@ -73,7 +74,6 @@ Here are some ideas to get you started:
 - [Docker Tops the Stack Overflow 2026 Developer Survey](https://www.ajeetraina.com/docker-tops-the-stack-overflow-2026-developer-survey/)
 - [AIGov Meetup Singapore: Agentic AI Governance](https://www.ajeetraina.com/aigov-meetup-singapore-agentic-ai-governance/)
 - [Docker does that?! Five Docker capabilities in one morning - WeAreDevelopers NA 2026](https://www.ajeetraina.com/docker-does-that-five-docker-capabilities-in-one-morning-wearedevelopers-na-2026/)
-- [Getting Started with Docker Cloud Sandboxes](https://www.ajeetraina.com/getting-started-with-docker-cloud-sandboxes/)
 <!-- BLOG-POST-LIST:END -->
 
 
